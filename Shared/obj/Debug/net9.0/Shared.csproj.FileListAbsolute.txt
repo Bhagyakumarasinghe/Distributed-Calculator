@@ -1,0 +1,11 @@
+D:\PD Projects\Calculator\Shared\bin\Debug\net9.0\Shared.deps.json
+D:\PD Projects\Calculator\Shared\bin\Debug\net9.0\Shared.dll
+D:\PD Projects\Calculator\Shared\bin\Debug\net9.0\Shared.pdb
+D:\PD Projects\Calculator\Shared\obj\Debug\net9.0\Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\PD Projects\Calculator\Shared\obj\Debug\net9.0\Shared.AssemblyInfoInputs.cache
+D:\PD Projects\Calculator\Shared\obj\Debug\net9.0\Shared.AssemblyInfo.cs
+D:\PD Projects\Calculator\Shared\obj\Debug\net9.0\Shared.csproj.CoreCompileInputs.cache
+D:\PD Projects\Calculator\Shared\obj\Debug\net9.0\Shared.dll
+D:\PD Projects\Calculator\Shared\obj\Debug\net9.0\refint\Shared.dll
+D:\PD Projects\Calculator\Shared\obj\Debug\net9.0\Shared.pdb
+D:\PD Projects\Calculator\Shared\obj\Debug\net9.0\ref\Shared.dll
